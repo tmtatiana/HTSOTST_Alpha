@@ -1,0 +1,19 @@
+RELEASE NOTES: ALPHA RELEASE
+How the Sands of Time Slips Through
+
+3 O'clock Studios
+
+
+Placeholder Elements:
+
+Our final game screens are not implemented in this build and some character materials are not on the requisite models.
+
+
+Bugs or Limitations:
+
+Some item interactivity elements break at different moments of the game and are only functional in certain versions of a level's layout. Notable in the drawer and door in level 2 that only react expectedly when in the present version of the mother's room. Some non-player avatars have dysfunctional animation controls and do not enter the proper animation state in relation to the action they are performing.
+
+
+Features Difficult to Observe:
+
+The dialogue system is not exhibited to the depth that it is meant to be implemented as many cutscenes were not ready for inclusion in this build. For similar reasons the narrative depth and context for gameplay are difficult to witness as well.
